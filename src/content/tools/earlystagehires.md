@@ -18,7 +18,7 @@ pros:
 cons:
   - Focused on early-stage startups, not general job hunting
   - Role volume is deliberately small, quality over quantity
-featured: true
+featured: false
 date_added: 2026-07-16
 last_updated: 2026-07-16
 ---
