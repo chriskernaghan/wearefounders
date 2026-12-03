@@ -20,7 +20,7 @@ cons:
   - Role volume is deliberately small, quality over quantity
 featured: false
 date_added: 2026-07-16
-last_updated: 2026-07-16
+last_updated: 2026-12-03
 ---
 
 earlystagehires is a curated job board for people who want to join a startup early, founding roles, fractional execs, and first-10-hire positions at companies before they're household names. Roles are organized by function (engineering, product, design, growth, sales, ops) and filterable by country, with everything checked rather than scraped wholesale, so the list stays small and genuinely early-stage instead of drowning in enterprise and recruiter noise.
