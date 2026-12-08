@@ -11,7 +11,7 @@ pricing_from: 0
 pricing_currency: EUR
 pricing_model: freemium
 free_tier: true
-free_trial_days: 7
+free_trial_days: null
 affiliate_url: null
 affiliate_program: None
 website: https://customermates.com
@@ -28,7 +28,6 @@ cons:
   - No quotes, invoicing, SMS, telephony, or built-in email sequences
   - Early stage, with no customer references on the site yet
 last_updated: 2026-11-09
-listed_on: 2026-11-07
 ---
 
 Customermates is a CRM built on the assumption that an AI agent is a colleague rather than a feature. Instead of bolting an assistant onto the sidebar, it gives any agent its own user account and role, so Claude, ChatGPT, Cursor, or anything else speaking MCP logs in, works within permissions you set, and leaves an audit trail like any other user. The MCP server exposes up to 59 tools depending on plan and permissions, which is a serious surface rather than a token integration.
