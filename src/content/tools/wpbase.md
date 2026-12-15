@@ -19,7 +19,7 @@ pros:
 cons:
   - WordPress-focused, not for other platforms unless you're migrating
   - A hands-on service, not a self-serve tool
-featured: true
+featured: false
 date_added: 2026-07-16
 last_updated: 2026-07-16
 ---
